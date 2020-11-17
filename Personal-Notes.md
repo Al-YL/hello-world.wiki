@@ -1,4 +1,4 @@
-# 2FA SMS without Country Code +86
+# Country Code +86 enabling GitHub two-factor authentication (2FA) via SMS
 
 * Open the Chrome DevTools/Google Developers: **Ctrl+Shift+I** (Windows) or **Cmd+Opt+I** (Mac)
 
